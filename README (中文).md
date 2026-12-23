@@ -212,11 +212,15 @@ Atelier Studio 未来会提供一个在**电脑系统中显示为输出设备** 
 
 **Atelier Studio** 为付费软件，售价为 **350 元人民币**。也可使用等值 **55 USDT** 的加密货币付款，接受：**USDT, USDC, BTC, ETH, 和 SOL**。
 
+如欲购买请**联系作者：Email (JackieHe12345@gmail.com), WeChat (微信) (JackieWorkingAcc), 或者 QQ (1261965074)**
+
 购买后，后续版本持续永久更新。
 
-近期还会发布一个仅去掉升频模块的版本，供大家免费试用。
+近期还会发布一个仅去掉升频模块的版本，供大家免费使用。
 
-**Atelier Studio 的 主打功能 是 升频模块，GitHub 仓库会提供升频试听文件。也可以联系作者 Email (JackieHe12345@gmail.com), Vx (JackieWorkingAcc), 或者 QQ (1261965074) 发歌曲文件给作者帮升频试听。 如果试听后觉得 Atelier Studio 的升频不好听，就请完全不要考虑购买 Studio 版。**
+**Atelier Studio 的 主打功能 是 升频模块，GitHub 仓库会提供升频试听文件。也可以联系作者 Email (JackieHe12345@gmail.com), WeChat (微信) (JackieWorkingAcc), 或者 QQ (1261965074) 发歌曲文件给作者帮升频试听。 如果试听后觉得 Atelier Studio 的升频不好听，就请完全不要考虑购买 Studio 版。**
+
+**请在仓库文件夹中下载试听音频进行尝试**
 
 后续版本还会内置作者认为声音优秀的母带插件预设组合，包括但不限于：Sony 数字磁带母带机、Studer A800 母带机 等插件。作者会先把参数调好并确认这些组合能够“即插即用”，再将它们集成到软件中。用户安装 Atelier Studio 后即可直接使用，不需要手动安装插件，也不需要为内置预设重新设置参数。Atelier Studio 仍然可以像普通 DAW 一样使用外部插件。
 ## 声明
